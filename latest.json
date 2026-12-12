@@ -1,8 +1,7 @@
-
 {
-  "version": "1.0.0",
-  "download_url": "",
-  "sha256": "",
-  "release_notes": "Initial release",
+  "version": "1.1.0",
+  "download_url": "https://github.com/chanuka-gamage/Vidscale-Updades/releases/download/v1.1.0/VidScale.exe",
+  "sha256": "1BC68BCBE20683DD2563DC5385FEB6BCCFB37B4900F77177FE82558ABF9CFC46",
+  "release_notes": "Improved VidScale software",
   "mandatory": false
 }
